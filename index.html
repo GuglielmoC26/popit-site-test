@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pop It! | not_a_bubble.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+  <div class="intro">
+  <header class="header">
+    <div class="header__inner container">
+      <a class="logo" href="#top">not_a_bubble.com</a>
+      <button class="header__burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+      <nav class="menu" id="menu">
+        <ul class="menu__list">
+          <li class="menu__item"><a class="menu__link" href="#about">About</a></li>
+          <li class="menu__item"><a class="menu__link" href="#sale">Sale</a></li>
+          <li class="menu__item"><a class="menu__link" href="#contacts">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <h1 class="hero__title">Pop it!</h1>
+          <p class="hero__subtitle">Best Antistress Toy is the Endless toy bubble wrap!</p>
+          <a class="button button--large" href="#sale">Buy</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title">What is Pop it exactly?</h2>
+        <p class="about__text">This is a child's game, in which the process can be compared to the bursting of a bubble wrap. But unlike film, pop-it can be pressed with the same characteristic sensations and sounds "endlessly": dozens of silicone bubbles are simply squeezed out in the other direction.</p>
+      </div>
+    </section>
+
+    <section class="products" id="sale">
+      <div class="container">
+        <h2 class="section-title">Choose your Pop-It!</h2>
+        <ul class="products__list">
+          <li class="product-card">
+            <img class="product-card__image" src="img/square.png" alt="Multicolored square pop it" width="160" height="160">
+            <h3 class="product-card__name">Multicolored square</h3>
+            <a class="button button--secondary" href="#contacts">Buy</a>
+          </li>
+          <li class="product-card">
+            <img class="product-card__image" src="img/amongus.png" alt="Marbled pop it" width="160" height="160">
+            <h3 class="product-card__name">Among Us, marbled</h3>
+            <a class="button button--secondary" href="#contacts">Buy</a>
+          </li>
+          <li class="product-card">
+            <img class="product-card__image" src="img/round.png" alt="Multicolored round pop it" width="160" height="160">
+            <h3 class="product-card__name">Multicolored round</h3>
+            <a class="button button--secondary" href="#contacts">Buy</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="rules">
+      <div class="rules__inner container">
+        <div class="rules__content">
+          <h2 class="section-title section-title--left">Rules of the game</h2>
+          <p class="rules__text">Players take turns and click on the bumps. It is imperative to finish the row that you started. You can press a maximum of 3 bubbles at the same time (they must be near, you cannot press several pimples at once, if they are not close to each other) The task is to make the opponent go last. Who went last - he lost!</p>
+        </div>
+        <img class="rules__image" src="img/photo.jpg" alt="Playing with a pop it" width="481" height="374">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="footer__inner container">
+      <a class="logo logo--light" href="#top">not_a_bubble.com</a>
+      <ul class="footer__list">
+        <li class="footer__item"><a class="footer__link" href="#">Payment Methods</a></li>
+        <li class="footer__item"><a class="footer__link" href="#">Delivery</a></li>
+        <li class="footer__item"><a class="footer__link" href="#">Wholesale</a></li>
+        <li class="footer__item"><a class="footer__link" href="#">Contacts</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
